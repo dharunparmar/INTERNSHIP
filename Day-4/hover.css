@@ -1,0 +1,124 @@
+* {
+    margin: 0%;
+    padding: 0%;
+
+}
+body {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        display: flex;
+        padding: 50px;
+        justify-content: center;
+
+}
+.botton {
+        display: flex;
+        color: blue;
+        flex-direction: column;
+        gap: 50px;
+
+}
+.child1 {
+    border-radius: 5px;
+    border: 5px solid rgb(151, 151, 248);
+    background-color:transparent;
+    font-size: xx-large;
+    padding: 15px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease ;
+    
+}
+.child2 {
+    color: white;
+    background-color: rgb(255, 0, 0);
+    font-size: xx-large;
+    padding: 15px 30px;
+    border: 5px solid rgb(248, 151, 151);
+
+}
+.child3 {
+    border-radius: 90px;
+    border: 5px solid rgb(151, 151, 248);
+    background-color:transparent;
+    font-size: xx-large;
+    padding: 15px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease ;
+}
+.child4 {
+    color: white;
+    background-color: rgb(255, 0, 0);
+    font-size: xx-large;
+    padding: 15px 30px;
+    border: 5px solid rgb(248, 151, 151);
+    border-radius: 90px;
+}
+.child5 {
+    color: white;
+    background-color: rgb(89, 0, 255);
+    font-size: xx-large;
+    padding: 15px 30px;
+    border: 5px solid rgb(151, 158, 248);
+    border-radius: 90px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.child6 {
+    color: white;
+    font-size: xx-large;
+    padding: 15px 30px;
+    border: 5px solid rgb(151, 158, 248);
+    border-radius: 90px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+
+.child1:hover {
+    color: rgb(255, 255, 255);
+    background-color: blue;
+
+}
+.child2:hover {
+    border-radius: 5px;
+    border: 5px solid rgb(151, 151, 248);
+    color: blue;
+    background-color:transparent;
+    padding: 15px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease ;
+}
+.child3:hover {
+    color: rgb(255, 255, 255);
+    background-color: blue;
+    border-color: blue;
+
+}
+.child4:hover {
+    border-radius: 90px;
+    border: 5px solid rgb(151, 151, 248);
+    color: blue;
+    background-color:transparent;
+    padding: 15px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease ;
+}
+.child5:hover {
+    border-radius: 90px;
+    border: 5px solid rgb(151, 151, 248);
+    color: blue;
+    background-color:transparent;
+    padding: 15px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease ;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.child6:hover {
+    border-radius: 90px;
+    border: 5px solid rgb(151, 151, 248);
+    color: rgb(255, 255, 255);
+    background-color:transparent;
+    padding: 15px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease ;
+    background: #22C1C3;
+    background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+}
